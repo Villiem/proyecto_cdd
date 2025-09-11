@@ -174,7 +174,7 @@ poblacion_clean <- poblacion %>%
 # PASO 5: PROCESAR CARACTERÍSTICAS DEL HOGAR
 # ===============================================
 
-hogar_vars <- concentrado %>%
+hogar_vars <- concentrado_2016 %>%
   select(folioviv, foliohog,
          # Ubicación geográfica
          ubica_geo, tam_loc,

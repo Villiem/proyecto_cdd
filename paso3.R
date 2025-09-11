@@ -9,10 +9,7 @@ cat("\nPrimeras filas para revisar:\n")
 print(head(trabajos_2016[, 1:10]))  # Mostrar primeras 10 columnas
 
 trabajos_2016 |>
-  filter(id_trabajo == 1) |>
-  select(folioviv, foliohog, numren, htrab, p
-
-
+  select()
 
 trabajos_clean <- trabajos_2016 %>%
   # Solo trabajo principal
@@ -22,7 +19,7 @@ trabajos_clean <- trabajos_2016 %>%
          htrab,        # Horas trabajadas por semana (nombre correcto)
          #pos.to.env(),      # Posición en la ocupación
          scian,        # Sector económico
-         emp_ppal     # Tamaño del establecimiento
+              # Tamaño del establecimiento
          # pres_8      # Comentado hasta verificar nombre correcto
   ) #%>%
   mutate(

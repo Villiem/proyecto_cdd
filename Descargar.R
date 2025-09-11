@@ -5,7 +5,7 @@
 library(purrr)
 library(rio)  # Para import/export
 library(fs)   # Para manejo de archivos y directorios
-
+library(importinegi)
 # Crear directorio de datos si no existe
 if (!dir.exists("./data")) {
   dir.create("./data", recursive = TRUE)
